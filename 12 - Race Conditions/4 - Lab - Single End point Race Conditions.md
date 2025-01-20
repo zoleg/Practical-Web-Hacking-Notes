@@ -1,7 +1,7 @@
 # 🧪 Lab: Single-endpoint Race Conditions
 
 **Lab URL:**  
-[https://portswigger.net/web-security/api-testing/lab-exploiting-mass-assignment-vulnerability](https://portswigger.net/web-security/api-testing/lab-exploiting-mass-assignment-vulnerability)
+[https://portswigger.net/web-security/race-conditions/lab-race-conditions-single-endpoint](https://portswigger.net/web-security/race-conditions/lab-race-conditions-single-endpoint)
 
 ## 📝 Lab Description
 

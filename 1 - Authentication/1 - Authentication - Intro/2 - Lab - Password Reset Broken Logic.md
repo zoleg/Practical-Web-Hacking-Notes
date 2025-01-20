@@ -34,7 +34,7 @@ Exploit the password reset functionality to gain access to Carlos's account and 
 
 - Your credentials: `wiener:peter`
 - Victim's username: `carlos`
-
+---
 ## Steps to Exploit
 
 1. **Initial Reconnaissance**

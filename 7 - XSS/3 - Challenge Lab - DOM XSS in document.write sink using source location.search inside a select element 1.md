@@ -65,7 +65,7 @@
 2. Locate the relevant script block, which contains the following vulnerable code:
     
 
-```
+```javascript
 <script>
 var stores = ["London","Paris","Milan"];
 var store = (new URLSearchParams(window.location.search)).get('storeId');
@@ -90,7 +90,7 @@ document.write('</select>');
 
 1. Modify the URL to inject a malicious payload:
     
-    ```
+    ```javascript
     product?productId=1&storeId="\></select><img src=1 onerror=alert(1)>
     ```
     

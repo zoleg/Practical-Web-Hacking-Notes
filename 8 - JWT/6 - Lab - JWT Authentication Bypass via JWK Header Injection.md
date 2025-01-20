@@ -69,10 +69,6 @@ Lab URL: [https://portswigger.net/web-security/jwt/lab-jwt-authentication-bypass
     - Locate the `/admin/delete?username=carlos` endpoint.
         
     - Send the request and complete the lab.
-        
-
----
-
 
 ---
 ## Instructor Solution
