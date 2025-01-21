@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 - Exam Prep Review/12 - Race Conditions/Review -  Multi-endpoint Race Conditions.md",
+                "file": "Template/Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Review -  Multi-endpoint Race Conditions"
+              "title": "Untitled"
             }
           }
         ]
@@ -71,6 +71,16 @@
               "state": {},
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "8779534cf2d8bc02",
+            "type": "leaf",
+            "state": {
+              "type": "VIEW_TYPE_LONGFORM_EXPLORER",
+              "state": {},
+              "icon": "longform",
+              "title": "Longform"
             }
           }
         ]
@@ -162,44 +172,44 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "006c0ef26558edb7",
+  "active": "f3d2d9d14596b56e",
   "lastOpenFiles": [
-    "0 - Exam Prep Review/12 - Race Conditions/Untitled 1.md",
+    "Check Lists/xxe_exam_preparation.md",
+    "Template/Untitled.md",
+    "Template",
+    "Check Lists/capstone_exam_preparation.md",
+    "Check Lists/race_conditions_exam_preparation.md",
+    "Check Lists/open_redirect_exam_preparation.md",
+    "Check Lists/websocket_exam_preparation.md",
+    "Check Lists/mass_assignment_exam_preparation.md",
+    "Untitled/websocket_exam_preparation (1).md",
+    "Check Lists/jwt_exam_preparation.md",
+    "Check Lists/xss_exam_preparation.md",
+    "Check Lists/file_inclusion_exam_preparation.md",
+    "Check Lists/sql_injection_exam_preparation.md",
+    "Check Lists/Access Control.md",
+    "Check Lists/Authentication.md",
+    "Check Lists/Checklist for Authentication Labs.md",
+    "Check Lists/SSRF.md",
+    "Discord Search Guide.md",
+    "Check Lists",
+    "Untitled.md",
+    "Untitled 1.md",
+    "Untitled/CVSS Report/Index.md",
+    "Untitled/CVSS Report/Untitled.Create.md",
+    "0 - Exam Prep Review/1 - Authentication/Untitled.md",
+    "Untitled/CVSS Report",
+    "0 - Exam Prep Review/1 - Authentication/Review- Username Enumeration via Response Timing.md",
+    "0 - Exam Prep Review/1 - Authentication/Review - Username Enumeration via Subtly Different Responses.md",
+    "0 - Exam Prep Review/1 - Authentication/Review -  Password Reset Broken Logic.md",
     "0 - Exam Prep Review/12 - Race Conditions/Review -  Multi-endpoint Race Conditions.md",
-    "12 - Race Conditions/6 - Lab - Race Conditions with Multi Endpoints.md",
-    "12 - Race Conditions/5 - Multi Endpoint Race Conditions.md",
-    "0 - Exam Prep Review/12 - Race Conditions/Review - Single-endpoint Race Conditions.md",
-    "12 - Race Conditions/4 - Lab - Single End point Race Conditions.md",
-    "12 - Race Conditions/3 - Single Endpoint Race Conditions.md",
-    "0 - Exam Prep Review/12 - Race Conditions/Review - Limit Overrun Race Conditions.md",
-    "12 - Race Conditions/2 - Lab -  Limit Overrun Race Conditions.md",
     "0 - Exam Prep Review/12 - Race Conditions",
-    "0 - Exam Prep Review/11 - Redirect/Review - DOM-Based Open Redirection.md",
-    "11 - Redirect/2 - Lab - Dom-Based Open Redirection.md",
-    "0 - Exam Prep Review/10 - Web Sockets/Review - Manipulating WebSocket Messages to Exploit Vulnerabilities.md",
     "0 - Exam Prep Review/11 - Redirect",
-    "10 - WebSocket/2 - Lab -  Manipulating WebSocket Messages to Exploit Vulnerabilities.md",
     "0 - Exam Prep Review/10 - Web Sockets",
-    "9 - Mass Assignment/2 - Lab Exploiting a Mass Assignment Vulenerability.md",
-    "0 - Exam Prep Review/9 - Mass Assignment/Review - Exploiting a Mass Assignment Vulnerability.md",
     "0 - Exam Prep Review/9 - Mass Assignment",
-    "8 - JWT/6 - Lab - JWT Authentication Bypass via JWK Header Injection.md",
-    "0 - Exam Prep Review/8 -JWT/Understanding JWT and JWK Injection Vulnerability.md",
-    "0 - Exam Prep Review/8 -JWT/Review JWT Authentication Bypass via Flawed Signature Verification.md",
-    "8 - JWT/3 - Lab - JWT Authentication Bypass via Flawed Signature Verification.md",
-    "0 - Exam Prep Review/8 -JWT/Review - JWT Authentication Bypass via Unverified Signature.md",
-    "8 - JWT/2 - Lab - JWT authentication bypass via unverified signature.md",
-    "8 - JWT/1 - Intro to JWT.md",
     "0 - Exam Prep Review/8 -JWT",
-    "13 - Capstone/Capstone Summary.md",
-    "7 - XSS/1.4 - Lab - Reflected XSS in JavaScript string with angle brackets encoded.md",
-    "7 - XSS/1.1- Lab - Reflected XSS into HTML context with most tags and attributes blocked.md",
-    "8 - JWT/5 - Header Injection.md",
     "0 - Exam Prep Review/7 - XSS",
     "0 - Exam Prep Review/6 - XXE",
-    "0 - Exam Prep Review/4 - SQL Injection",
-    "0 - Exam Prep Review/3 - SSRF",
-    "0 - Exam Prep Review/2 - Authetication",
     "Pasted Images/race condition.png",
     "Pasted Images/Pasted image 20250113180645.png",
     "Pasted Images/Pasted image 20250113153648.png",
