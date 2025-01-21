@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Template/Untitled.md",
+                "file": "Template/Web App Pen Test Template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "Web App Pen Test Template"
             }
           }
         ]
@@ -175,7 +175,7 @@
   "active": "f3d2d9d14596b56e",
   "lastOpenFiles": [
     "Check Lists/xxe_exam_preparation.md",
-    "Template/Untitled.md",
+    "Template/Web App Pen Test Template.md",
     "Template",
     "Check Lists/capstone_exam_preparation.md",
     "Check Lists/race_conditions_exam_preparation.md",

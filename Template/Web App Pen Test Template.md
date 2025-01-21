@@ -1,26 +1,4 @@
 
-
----
-
-### 🏗️ Key Enhancements:
-
-1. **Dynamic Prompts for Discovery**:
-    
-    - Include prompts for common vulnerabilities like XSS, IDOR, and CSRF based on findings.
-    - Add sections for brainstorming potential abuse cases.
-2. **Tool-Specific Notes**:
-    
-    - Include placeholders to log results directly from tools like **Burp Suite**, **FFUF**, or **Nmap**.
-3. **Visual Mapping**:
-    
-    - Add placeholders to describe how different endpoints or features interact (e.g., user flow diagrams).
-4. **Priority System**:
-    
-    - Integrate a system to rank vulnerabilities based on exploitability and impact.
-5. **Automation Ideas**:
-    
-    - Highlight tasks for automation (e.g., scanning all query parameters for SQLi).
-
 ---
 
 ### 📝 Template
